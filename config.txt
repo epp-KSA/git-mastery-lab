@@ -1,1 +1,1 @@
-"Version B from Developer" 
+"Version A from Admin" 
